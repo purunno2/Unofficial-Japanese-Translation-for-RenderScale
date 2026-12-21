@@ -1,0 +1,9 @@
+{
+    "pack": {
+        "description": "§aRenderScale 非公式日本語翻訳\n§21.20.1 - 26.4\n§2by purunno2",
+        "pack_format": 15,
+        "min_format": [15, 0],
+        "max_format": [104, 0],
+        "supported_formats": [15, 64]
+    }
+}
